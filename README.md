@@ -1,16 +1,64 @@
-# daily_quote_app
+Daily Quote App
 
-A new Flutter project.
+A beginner-friendly Flutter app that displays random motivational quotes. Users can mark quotes as favorites, view them later, and read about the app on a dedicated About screen.
 
-## Getting Started
+✨ Features
 
-This project is a starting point for a Flutter application.
+📜 Random Quotes – Tap the button to get a new motivational quote.
 
-A few resources to get you started if this is your first Flutter project:
+❤️ Favorites – Save quotes you love and view them on a separate screen.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+ℹ️ About Screen – Learn more about the app.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🗂 Clean Structure – Organized into models, services, widgets, and screens.
+
+🛠 Flutter Basics – Demonstrates navigation, state management with setState, and reusable widgets.
+
+🗂 Project Structure
+lib/
+├─ main.dart
+├─ routes/
+│  └─ app_routes.dart
+├─ models/
+│  └─ quote.dart
+├─ services/
+│  └─ quote_service.dart
+├─ widgets/
+│  └─ quote_card.dart
+└─ screens/
+   ├─ home_screen.dart
+   ├─ favorites_screen.dart
+   └─ about_screen.dart
+
+🚀 Getting Started
+Prerequisites
+
+Flutter SDK
+ installed
+
+Emulator or physical device connected
+
+Installation & Run
+git clone <your-repo-url>
+cd daily_quote_app
+flutter pub get
+flutter run
+
+🖥 Screenshots
+
+(Add screenshots of Home, Favorites, About screens here)
+
+📚 Learnings
+
+Building UI with widgets
+
+State management using setState and ValueNotifier
+
+Navigation using named routes
+
+Code organization in Flutter
+
+📜 License
+
+This project is open source and available under the MIT License
+.
